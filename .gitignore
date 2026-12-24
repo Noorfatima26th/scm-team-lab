@@ -1,0 +1,13 @@
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+# Ignore rules for scm-team-lab
